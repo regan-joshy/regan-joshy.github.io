@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Regan Joshy - Cybersecurity Student & Ethical Hacking Enthusiast Portfolio. Showcasing penetration testing, network security, projects, and certifications.">
+    <title>Regan Joshy | Cybersecurity Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Matrix Rain Canvas Background -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="bracket">&lt;</span>R3GAN_J0SHY<span class="slash">/</span><span class="bracket">&gt;</span>
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <i data-lucide="menu" class="icon-menu"></i>
+                <i data-lucide="x" class="icon-close hidden"></i>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link contact-btn-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-terminal" id="hero-terminal">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="terminal-title">system_shell.sh</div>
+                    <div class="terminal-status">
+                        <span class="pulse-dot"></span> SECURE_CONNECTION
+                    </div>
+                </div>
+                <div class="terminal-body">
+                    <div class="log-line text-muted">&gt; Initializing security handshake...</div>
+                    <div class="log-line text-muted">&gt; Port check: 22, 80, 443 [OPEN]</div>
+                    <div class="log-line text-green">&gt; Identity Decrypted. ACCESS GRANTED.</div>
+                    
+                    <div class="hero-content">
+                        <h2 class="glitch-text" data-text="REGAN JOSHY">REGAN JOSHY</h2>
+                        <h1 class="typing-text-container">
+                            <span class="typing-text" id="typing-text"></span><span class="cursor">|</span>
+                        </h1>
+                        <p class="hero-desc">
+                            Focused on exploring system vulnerabilities, defending network infrastructures, and building secure software applications. Ready to safeguard the digital frontier.
+                        </p>
+                        
+                        <div class="hero-actions">
+                            <a href="https://github.com/regan-joshy" target="_blank" class="cyber-btn primary-neon" id="hero-github-btn">
+                                <i data-lucide="github"></i> GitHub
+                                <span class="btn-glow"></span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/reganjoshy" target="_blank" class="cyber-btn secondary-neon" id="hero-linkedin-btn">
+                                <i data-lucide="linkedin"></i> LinkedIn
+                                <span class="btn-glow"></span>
+                            </a>
+                            <a href="#" class="cyber-btn accent-neon" id="hero-resume-btn">
+                                <i data-lucide="download"></i> Download Resume
+                                <span class="btn-glow"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll to About Section">
+                <i data-lucide="chevrons-down" class="bounce"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">01.</span>
+                <h2 class="sec-title">About Me</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-card terminal-card">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">about_me.txt</div>
+                    </div>
+                    <div class="terminal-body select-text">
+                        <p class="terminal-prompt">regan@cybersec:~$ cat about_me.txt</p>
+                        <p class="about-text">
+                            I am an MCA Cybersecurity student passionate about ethical hacking, penetration testing, network security, and modern defensive and offensive cybersecurity technologies.
+                        </p>
+                        <p class="about-text">
+                            I enjoy learning new security tools, studying vulnerability payloads, analyzing network packets, and solving real-world cybersecurity challenges. I aim to build a strong career in securing digital systems, detecting threat vectors, and implementing robust security controls.
+                        </p>
+                        <p class="terminal-prompt">regan@cybersec:~$ <span class="cursor-blink">_</span></p>
+                    </div>
+                </div>
+                
+                <div class="about-graphic">
+                    <div class="shield-container">
+                        <div class="pulse-ring ring-1"></div>
+                        <div class="pulse-ring ring-2"></div>
+                        <div class="pulse-ring ring-3"></div>
+                        <div class="shield-core">
+                            <i data-lucide="shield-check" class="shield-icon"></i>
+                        </div>
+                    </div>
+                    <div class="hud-stats">
+                        <div class="hud-stat">
+                            <span class="hud-label">STATUS</span>
+                            <span class="hud-value text-green">ACTIVE DEFENDER</span>
+                        </div>
+                        <div class="hud-stat">
+                            <span class="hud-label">ACADEMICS</span>
+                            <span class="hud-value text-cyan">JAIN UNIVERSITY</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">02.</span>
+                <h2 class="sec-title">Core Capabilities</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill Category: Programming Languages -->
+                <div class="skill-category-card glass-card">
+                    <div class="card-edge-highlight"></div>
+                    <div class="skill-header">
+                        <i data-lucide="code-2" class="skill-category-icon text-cyan"></i>
+                        <h3>Languages</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill cyan-glow" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-percentage">60%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill cyan-glow" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">C / C++</span>
+                                <span class="skill-percentage">55%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill cyan-glow" style="width: 55%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL</span>
+                                <span class="skill-percentage">65%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill cyan-glow" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill cyan-glow" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category: Cyber Tools & OS -->
+                <div class="skill-category-card glass-card">
+                    <div class="card-edge-highlight"></div>
+                    <div class="skill-header">
+                        <i data-lucide="terminal" class="skill-category-icon text-green"></i>
+                        <h3>Security & Systems</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Kali Linux</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill green-glow" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Wireshark</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill green-glow" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Nmap</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill green-glow" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Metasploit</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill green-glow" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Category: Core Domains -->
+                <div class="skill-category-card glass-card">
+                    <div class="card-edge-highlight"></div>
+                    <div class="skill-header">
+                        <i data-lucide="activity" class="skill-category-icon text-purple"></i>
+                        <h3>Domain Expertise</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Network Security</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill purple-glow" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Web Development</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill purple-glow" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Penetration Testing</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill purple-glow" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">DevSecOps</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill purple-glow" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience-section" id="experience">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">03.</span>
+                <h2 class="sec-title">Experience</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item left">
+                    <div class="timeline-dot-container">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="card-edge-highlight"></div>
+                        <span class="timeline-date">Nov 2024 - Present</span>
+                        <h3 class="role-title">Cyber Security Intern</h3>
+                        <h4 class="company-name text-cyan">Vynzora Pvt. Ltd, Kochi</h4>
+                        <p class="experience-desc">
+                            Conducted targeted vulnerability assessments and simulated attacks against test infrastructure. Monitored security alerts, conducted system policy audits, and generated professional documentation to outline critical threat vectors.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item right">
+                    <div class="timeline-dot-container">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="card-edge-highlight"></div>
+                        <span class="timeline-date">Jun 2024 - Aug 2024</span>
+                        <h3 class="role-title">Cyber Security Intern</h3>
+                        <h4 class="company-name text-green">Cyber Cell Kannur</h4>
+                        <p class="experience-desc">
+                            Assisted team in monitoring network traffic logs, analyzing threat patterns, and understanding cybersecurity incidents. Contributed to cyber crime awareness drives and research regarding defensive standards.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects-section" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">04.</span>
+                <h2 class="sec-title">Recent Operations</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Nmap Assessment -->
+                <div class="project-card glass-card" id="nmap-project">
+                    <div class="card-edge-highlight"></div>
+                    <div class="project-header">
+                        <i data-lucide="scan" class="project-icon text-cyan"></i>
+                        <h3>Vulnerability Assessment using Nmap</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Designed and executed detailed security scanning operations targeting sandboxed systems. Analyzed open ports, running services, and detected potential vulnerabilities mapping to CVE indices.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Nmap</span>
+                            <span class="tag">Vulnerability Scan</span>
+                            <span class="tag">Kali Linux</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="simulation-btn cyber-btn-sm" id="btn-nmap-sim">
+                            <i data-lucide="play" class="sm-icon"></i> Run Scan Simulation
+                        </button>
+                    </div>
+                    <!-- Live terminal output box for simulation -->
+                    <div class="simulation-terminal hidden" id="nmap-sim-output">
+                        <div class="sim-header">
+                            <span>nmap_scan_console</span>
+                            <button class="close-sim-btn" id="close-nmap-sim"><i data-lucide="x"></i></button>
+                        </div>
+                        <pre class="sim-content select-text" id="nmap-sim-text"></pre>
+                    </div>
+                </div>
+
+                <!-- Project 2: Wireshark Traffic Analysis -->
+                <div class="project-card glass-card" id="wireshark-project">
+                    <div class="card-edge-highlight"></div>
+                    <div class="project-header">
+                        <i data-lucide="network" class="project-icon text-green"></i>
+                        <h3>Wireshark Traffic Analysis</h3>
+                    </div>
+                    <div class="project-body">
+                        <p>
+                            Captured and analyzed local and remote network packets. Identified malicious payload delivery signatures, suspicious ARP requests, and inspected standard unencrypted protocol data streams (HTTP, DNS).
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Wireshark</span>
+                            <span class="tag">Packet Capture</span>
+                            <span class="tag">PCAP Analysis</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <button class="simulation-btn cyber-btn-sm" id="btn-wireshark-sim">
+                            <i data-lucide="eye" class="sm-icon"></i> Inspect Packet Stream
+                        </button>
+                    </div>
+                    <!-- Live packet dump simulation -->
+                    <div class="simulation-terminal hidden" id="wireshark-sim-output">
+                        <div class="sim-header">
+                            <span>packet_sniffer_stdout</span>
+                            <button class="close-sim-btn" id="close-wireshark-sim"><i data-lucide="x"></i></button>
+                        </div>
+                        <div class="packet-filters">
+                            <span class="filter-badge active" data-filter="all">ALL</span>
+                            <span class="filter-badge" data-filter="tcp">TCP</span>
+                            <span class="filter-badge" data-filter="http">HTTP</span>
+                            <span class="filter-badge" data-filter="dns">DNS</span>
+                        </div>
+                        <div class="sim-content select-text packet-list" id="wireshark-sim-text"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications-section" id="certifications">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">05.</span>
+                <h2 class="sec-title">Certifications</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-badge">
+                        <i data-lucide="award" class="cert-icon text-green"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Ethical Hacking Fundamentals</h3>
+                        <p class="cert-issuer">Offensive / Core Security Concept Training</p>
+                    </div>
+                </div>
+                
+                <!-- Cert 2 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-badge">
+                        <i data-lucide="shield-alert" class="cert-icon text-cyan"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Metasploit for Beginners</h3>
+                        <p class="cert-issuer">Penetration Testing Framework Mastery</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-badge">
+                        <i data-lucide="git-branch" class="cert-icon text-purple"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Introduction to DevSecOps</h3>
+                        <p class="cert-issuer">Secure Pipeline Integration & Code Analysis</p>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card glass-card">
+                    <div class="cert-badge">
+                        <i data-lucide="cpu" class="cert-icon text-yellow"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h3>Machine Learning with Python</h3>
+                        <p class="cert-issuer">Data Analysis & Predictive Cyber Threat Modeling</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">06.</span>
+                <h2 class="sec-title">Academic Background</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="education-grid">
+                <!-- Edu 1 -->
+                <div class="edu-card glass-card">
+                    <div class="card-edge-highlight"></div>
+                    <div class="edu-header">
+                        <i data-lucide="graduation-cap" class="edu-icon text-cyan"></i>
+                        <div class="edu-title-block">
+                            <h3>MCA Cybersecurity Specialization</h3>
+                            <span class="edu-inst">Jain University, Kochi</span>
+                        </div>
+                    </div>
+                    <div class="edu-body">
+                        <p>Focusing on advanced network defence protocols, cryptography mechanisms, incident management, ethical hacking methodologies, and risk mitigation strategies.</p>
+                    </div>
+                </div>
+
+                <!-- Edu 2 -->
+                <div class="edu-card glass-card">
+                    <div class="card-edge-highlight"></div>
+                    <div class="edu-header">
+                        <i data-lucide="graduation-cap" class="edu-icon text-purple"></i>
+                        <div class="edu-title-block">
+                            <h3>BCA Cyber Security, Ethical Hacking and IoT</h3>
+                            <span class="edu-inst">Yenepoya University (with TCS)</span>
+                        </div>
+                    </div>
+                    <div class="edu-body">
+                        <p>Established core foundations in computer applications, programming models (Python, C++), IoT security principles, and industry-oriented ethical hacking frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="sec-number">07.</span>
+                <h2 class="sec-title">Establish Connection</h2>
+                <div class="title-line"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Info cards & direct paths -->
+                <div class="contact-methods">
+                    <div class="glass-card contact-card">
+                        <i data-lucide="mail" class="contact-icon text-green"></i>
+                        <div class="contact-detail">
+                            <span class="label">SECURE_EMAIL</span>
+                            <a href="mailto:reganjoshy8@gmail.com" class="value select-text">reganjoshy8@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-card">
+                        <i data-lucide="github" class="contact-icon text-cyan"></i>
+                        <div class="contact-detail">
+                            <span class="label">GITHUB_HANDLE</span>
+                            <a href="https://github.com/regan-joshy" target="_blank" class="value">regan-joshy</a>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-card">
+                        <i data-lucide="linkedin" class="contact-icon text-purple"></i>
+                        <div class="contact-detail">
+                            <span class="label">LINKEDIN_PROFILE</span>
+                            <a href="https://www.linkedin.com/in/reganjoshy" target="_blank" class="value">reganjoshy</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Cybersecurity Console -->
+                <div class="terminal-card terminal-cli">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">interactive_console.sh</div>
+                        <div class="terminal-status"><i data-lucide="terminal" class="sm-icon"></i> CLI Mode</div>
+                    </div>
+                    <div class="terminal-body" id="cli-body">
+                        <div class="cli-output" id="cli-output">
+                            <div class="cli-line">Welcome to R3GAN_J0SHY security portal terminal.</div>
+                            <div class="cli-line">Type <span class="text-green">help</span> to view available terminal actions.</div>
+                            <div class="cli-line">----------------------------------------------------</div>
+                        </div>
+                        <div class="cli-input-line">
+                            <span class="cli-prompt">visitor@sec-port:~$</span>
+                            <input type="text" id="cli-input" class="cli-input" autofocus autocomplete="off" spellcheck="false" aria-label="Terminal Command Input">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-status">
+                <span class="pulse-dot text-green"></span>
+                <span class="status-text">SECURE PORTAL ONLINE // ENCRYPTED LINK SSL</span>
+            </div>
+            <div class="footer-text">
+                <p>&copy; 2026 Regan Joshy. Built with Vanilla Web Tech. All Rights Reserved.</p>
+            </div>
+            <div class="footer-meta">
+                <span class="meta-label">SYS_LOC:</span> <span class="meta-val">0x7F000001</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
